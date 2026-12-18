@@ -9,7 +9,7 @@ ISS Camera Geolocate Installation
 ISS Camera Geolocate works under Python 3.12+ on most Mac/Linux setups. Windows installation and other Python versions are currently untested.
 
 In the main source directory:  
-`python -m pip install .`
+`pip install .`
 
 The following dependencies need to be installed first:
 
